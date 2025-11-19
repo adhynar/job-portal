@@ -1,0 +1,1 @@
+<a {{ $attributes->merge(['class'=>'text-base font-bold text-[#A10000]']) }}>{{ $slot }}</a>
